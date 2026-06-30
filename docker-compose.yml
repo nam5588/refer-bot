@@ -1,0 +1,24 @@
+# Production: bitta bot servisi. MongoDB sifatida tashqi Atlas (MONGO_URI) ishlatiladi.
+# Ishga tushirish:  docker compose up -d --build
+# Loglarni ko'rish:  docker compose logs -f
+services:
+  bot:
+    build: .
+    image: tg-invite-bot:latest
+    container_name: tg-invite-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    # Polling rejimida tashqi port ochish shart emas (MongoDB sifatida Atlas).
+
+  # --- Ixtiyoriy: Atlas o'rniga lokal MongoDB ishlatmoqchi bo'lsangiz ---
+  # .env'da MONGO_URI=mongodb://mongo:27017 qiling va quyidagini yoqing:
+  # mongo:
+  #   image: mongo:7
+  #   container_name: tg-invite-mongo
+  #   restart: unless-stopped
+  #   volumes:
+  #     - mongo_data:/data/db
+  #
+# volumes:
+#   mongo_data:

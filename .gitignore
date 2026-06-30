@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Node
+node_modules/
+dist/
+npm-debug.log*
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store

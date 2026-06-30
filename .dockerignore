@@ -1,0 +1,23 @@
+# Secrets — hech qachon image ichiga kirmasin
+.env
+
+# Node artefaktlari (image ichida qaytadan o'rnatiladi/quriladi)
+node_modules/
+dist/
+npm-debug.log*
+
+# Loglar
+logs/
+*.log
+
+# Git va IDE
+.git/
+.gitignore
+.idea/
+.vscode/
+
+# Hujjatlar
+*.md
+
+# OS
+.DS_Store
